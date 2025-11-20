@@ -1,70 +1,222 @@
-# Getting Started with Create React App
+# 📅 Photo Calendar App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A beautiful, fully-featured photo calendar application built with React. Create personalized calendars with photos and track important events like birthdays, anniversaries, and more!
 
-## Available Scripts
+![Photo Calendar](https://img.shields.io/badge/React-18.x-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+### 📸 Photo Management
+- Upload custom photos for each month (JPEG, PNG, GIF, WebP)
+- Image validation (max 5MB)
+- Easy remove/replace functionality
+- Beautiful placeholder for months without photos
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 📆 Event Tracking
+- Add unlimited events per month
+- Three event types:
+  - 🎂 **Birthday** (Pink indicator)
+  - ❤️ **Anniversary** (Red indicator)
+  - 📅 **Other Events** (Blue indicator)
+- Visual event indicators on calendar dates
+- Event list with easy management
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 💾 Data Management
+- **Auto-save**: All data automatically saved to localStorage
+- **Export/Backup**: Download your calendar data as JSON
+- **Import**: Restore from backup files
+- **Year Navigation**: Easily switch between years
+- **Clear Data**: Option to reset calendar with confirmation
 
-### `npm test`
+### 🖨️ Export Options
+- **Print**: Print-optimized landscape layout
+- **Download**: Save calendar as high-quality PNG image
+- Print-friendly with automatic 3-column grid
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 📱 Fully Responsive
+- **Mobile**: Single column layout (< 640px)
+- **Tablet**: 2 columns (640px - 1024px)
+- **Desktop**: 3 columns (1024px - 1280px)
+- **Large Desktop**: 4 columns (> 1280px)
 
-### `npm run build`
+### 🎨 UI/UX Features
+- Current month highlighted with blue ring
+- Today's date highlighted in blue
+- Smooth hover effects and transitions
+- Loading states and error handling
+- Form validation with helpful error messages
+- Responsive modal dialogs
+- Clean, modern design with Tailwind CSS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🚀 Getting Started
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Installation
 
-### `npm run eject`
+1. **Clone the repository**
+```bash
+git clone https://github.com/yourusername/photo-calendar.git
+cd photo-calendar
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. **Install dependencies**
+```bash
+npm install
+# or
+yarn install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+3. **Required dependencies**
+```bash
+npm install react react-dom lucide-react
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Running the App
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm start
+# or
+yarn start
+```
 
-## Learn More
+Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📦 Build for Production
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm run build
+# or
+yarn build
+```
 
-### Code Splitting
+This creates an optimized production build in the `build` folder.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎯 Usage Guide
 
-### Analyzing the Bundle Size
+### Adding Photos
+1. Click the camera icon on any month card
+2. Select an image file (max 5MB)
+3. Photo will be automatically saved
+4. Click the X button to remove a photo
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Adding Events
+1. Click "Add Event" button on any month
+2. Fill in the details:
+   - **Date**: Day of the month (1-31)
+   - **Title**: Event name (2-50 characters)
+   - **Type**: Birthday, Anniversary, or Other
+3. Click "Add Event" to save
+4. Events appear in the list below the calendar
 
-### Making a Progressive Web App
+### Managing Data
+- **Export**: Click "Backup" to download JSON file
+- **Import**: Click "Import" to restore from backup
+- **Clear**: Click "Clear" to delete all data for current year
+- **Navigate Years**: Use arrows or input field to change year
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Printing/Downloading
+- **Print**: Click "Print" for print-optimized view
+- **Download**: Click "Download" to save as PNG image
 
-### Advanced Configuration
+## 🛠️ Technical Details
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Technologies Used
+- **React** 18.x - UI framework
+- **Lucide React** - Icon library
+- **Tailwind CSS** - Styling (via utility classes)
+- **html2canvas** - Canvas rendering for downloads
+- **localStorage** - Data persistence
 
-### Deployment
+### Key Components
+- `PhotoCalendar` - Main component
+- `MonthCard` - Individual month display
+- Event management modals
+- Responsive grid layout
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Data Structure
+```javascript
+{
+  "0": { // January (0-indexed)
+    "image": "base64_image_data",
+    "imageName": "photo.jpg",
+    "uploadDate": "2025-01-01T00:00:00.000Z",
+    "events": [
+      {
+        "id": 1234567890,
+        "date": 15,
+        "title": "Birthday Party",
+        "type": "birthday",
+        "createdAt": "2025-01-01T00:00:00.000Z"
+      }
+    ]
+  }
+}
+```
 
-### `npm run build` fails to minify
+### Storage
+- Data stored in localStorage as `calendar-{year}`
+- Separate storage for each year
+- Automatic save on every change
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🎨 Customization
+
+### Colors
+Edit the Tailwind classes in the component:
+- Primary: `bg-blue-500` (buttons, highlights)
+- Birthday: `bg-pink-500`
+- Anniversary: `bg-red-500`
+- Other events: `bg-blue-500`
+
+### Layout
+Adjust grid columns in the main div:
+```jsx
+className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+```
+
+## 🐛 Troubleshooting
+
+### Images not loading
+- Check file size (max 5MB)
+- Ensure file type is supported (JPEG, PNG, GIF, WebP)
+
+### Data not saving
+- Check browser localStorage is enabled
+- Clear cache if storage is full
+- Try exporting and reimporting data
+
+### Print layout issues
+- Use landscape orientation
+- Check browser print settings
+- Ensure CSS is loaded
+
+## 📝 License
+
+This project is licensed under the MIT License.
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📧 Support
+
+For support, email your-email@example.com or open an issue on GitHub.
+
+## 🙏 Acknowledgments
+
+- Icons by [Lucide](https://lucide.dev/)
+- Built with [React](https://reactjs.org/)
+- Styled with [Tailwind CSS](https://tailwindcss.com/)
+
+---
+
+Made with ❤️ by Kuldeep Kumawat
